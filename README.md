@@ -23,6 +23,11 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000)
 
+## Live Demo
+
+- **Production:** [https://microgreen-three.vercel.app](https://microgreen-three.vercel.app)
+- **GitHub:** [https://github.com/akilsakthivelg/microgreen](https://github.com/akilsakthivelg/microgreen)
+
 ### Login Credentials
 
 | Username | Password |
