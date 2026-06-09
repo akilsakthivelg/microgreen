@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MicroGreen — Franchise & Automation Management Platform
+
+Production-grade frontend for microgreens franchise management, IoT grow monitoring, CRM, ERP, and subscription delivery.
+
+## Tech Stack
+
+- **Next.js 15** (App Router)
+- **TypeScript**
+- **Tailwind CSS v4**
+- **shadcn/ui** (Radix primitives)
+- **Framer Motion**
+- **Zustand** (state management)
+- **TanStack React Query** (API-ready)
+- **Recharts**
+- **Lucide React**
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Login Credentials
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Username | Password |
+|----------|----------|
+| `admin`  | `123`    |
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- Fake authentication with local persistence
+- Real-time simulated sensor updates (3s interval)
+- Full dashboard with metrics, charts, rack monitoring
+- Franchise, rack, leads, orders, inventory, finance modules
+- Dark/light theme toggle
+- Fully responsive (mobile, tablet, desktop)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+app/                 # Next.js App Router pages
+components/          # UI, layout, charts, monitoring
+hooks/               # Auth guard, realtime sensors
+store/               # Zustand stores
+mock-data/           # Static mock datasets
+services/            # API service stubs (future backend)
+types/               # TypeScript interfaces
+lib/                 # Utilities
+```
 
-## Deploy on Vercel
+## Future Integration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Architecture is prepared for:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Supabase / PostgreSQL
+- MQTT / IoT sensors
+- WebSockets
+- Razorpay payments
+- AI monitoring / camera feeds
+
+Replace `mock-data/` and `services/` implementations with real API calls. React Query hooks can wrap service methods without UI changes.
+
+## Scripts
+
+| Command       | Description          |
+|---------------|----------------------|
+| `npm run dev` | Development server   |
+| `npm run build` | Production build |
+| `npm start`   | Production server    |
